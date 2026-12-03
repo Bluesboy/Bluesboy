@@ -3,14 +3,14 @@
 lockfile_version = 2
 
 [[tools."aqua:astral-sh/uv"]]
-version = "0.13.8"
+version = "0.13.12"
 backend = "aqua:astral-sh/uv"
-specifiers = ["0.13.8"]
+specifiers = ["0.13.12"]
 
 [tools."aqua:astral-sh/uv"."platforms.linux-x64"]
-checksum = "sha256:5acfd9177cfecf0bf87578f059728215ccc884388988f55f7a65041b57387d91"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.8/uv-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/740313966"
+checksum = "sha256:0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/819508815"
 provenance = "github-attestations"
 
 [[tools."aqua:cocogitto/cocogitto"]]
@@ -24,15 +24,15 @@ url = "https://github.com/cocogitto/cocogitto/releases/download/7.0.0/cocogitto-
 url_api = "https://api.github.com/repos/cocogitto/cocogitto/releases/assets/366659350"
 
 [[tools."aqua:gohugoio/hugo/hugo-extended"]]
-version = "0.170.0"
+version = "0.171.0"
 backend = "aqua:gohugoio/hugo/hugo-extended"
-specifiers = ["0.170.0"]
+specifiers = ["0.171.0"]
 
 [tools."aqua:gohugoio/hugo/hugo-extended"."platforms.linux-x64"]
-checksum = "sha256:0930754ec22ad2dd1a252f8c31a5e57faccc9d15f1c3d381ddafcb96eeb8aef0"
+checksum = "sha256:1529ee0f88812ade2f8b3dbea82f5947e39af2e95e1d68b2c184deb066180150"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.170.0/hugo_extended_0.170.0_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/744015909"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/813078538"
 
 [[tools."aqua:rhysd/actionlint"]]
 version = "1.7.12"
