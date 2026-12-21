@@ -99,6 +99,9 @@ experience:
   - en: "Ensure application resilience and high availability; configure cloud infrastructure: GCP, GKE, GCLB, and Cloudflare."
     ru: "Обеспечение отказоустойчивости и высокой доступности приложений; настройка облачной инфраструктуры: GCP, GKE, GCLB и Cloudflare."
     featured: true
+  - en: Deploy and operate AI gateways — LiteLLM and agentgateway — and set up workflows for AI agents.
+    ru: Развёртывание и эксплуатация шлюзов AI на LiteLLM и agentgateway, настройка рабочих процессов для AI-агентов.
+    featured: true
   - en: Deploy ExternalDNS and cert-manager controllers and operator-managed Prometheus and Jaeger services.
     ru: Развёртывание контроллеров ExternalDNS и cert-manager, а также Prometheus и Jaeger под управлением операторов.
   - en: "Help developers prepare applications for cloud operations: monitoring, logging, and tracing."
