@@ -3,14 +3,14 @@
 lockfile_version = 2
 
 [[tools."aqua:astral-sh/uv"]]
-version = "0.13.12"
+version = "0.14.0"
 backend = "aqua:astral-sh/uv"
-specifiers = ["0.13.12"]
+specifiers = ["0.14.0"]
 
 [tools."aqua:astral-sh/uv"."platforms.linux-x64"]
-checksum = "sha256:0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/819508815"
+checksum = "sha256:5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
+url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/898258101"
 provenance = "github-attestations"
 
 [[tools."aqua:cocogitto/cocogitto"]]
@@ -24,15 +24,15 @@ url = "https://github.com/cocogitto/cocogitto/releases/download/7.0.0/cocogitto-
 url_api = "https://api.github.com/repos/cocogitto/cocogitto/releases/assets/366659350"
 
 [[tools."aqua:gohugoio/hugo/hugo-extended"]]
-version = "0.171.0"
+version = "0.174.0"
 backend = "aqua:gohugoio/hugo/hugo-extended"
-specifiers = ["0.171.0"]
+specifiers = ["0.174.0"]
 
 [tools."aqua:gohugoio/hugo/hugo-extended"."platforms.linux-x64"]
-checksum = "sha256:1529ee0f88812ade2f8b3dbea82f5947e39af2e95e1d68b2c184deb066180150"
+checksum = "sha256:c3367adda12042c316a01adcb5da05ad2bc1780bc8d0edb75ee825123e66146d"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/813078538"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.174.0/hugo_extended_0.174.0_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/978779079"
 
 [[tools."aqua:rhysd/actionlint"]]
 version = "1.7.12"
@@ -56,22 +56,22 @@ url = "https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-unk
 url_api = "https://api.github.com/repos/typst/typst/releases/assets/480300761"
 
 [[tools."aqua:typstyle-rs/typstyle"]]
-version = "0.15.3"
+version = "0.15.4"
 backend = "aqua:typstyle-rs/typstyle"
-specifiers = ["0.15.3"]
+specifiers = ["0.15.4"]
 
 [tools."aqua:typstyle-rs/typstyle"."platforms.linux-x64"]
-checksum = "sha256:e605da8ac55815bd343596210211994af02b54069bfd306f71d07c16542f74c2"
+checksum = "sha256:ac2069671cb114aa23fa922f7aca3344b5e982cdf97b78d8b577afc47ebe23c1"
 checksum_source = "mise-versions"
-url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-x86_64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/751380101"
+url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/839680687"
 
 [[tools.python]]
-version = "3.15.2"
+version = "3.15.3"
 backend = "core:python"
-specifiers = ["3.15.2"]
+specifiers = ["3.15.3"]
 
 [tools.python."platforms.linux-x64"]
-checksum = "sha256:ad23d1b73fac26440b0306ae06911031344c49a90ec19716c8362e7fa40cae43"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261110/cpython-3.15.2+20261110-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+checksum = "sha256:8b24d2ebd7326059c68fabc9101526523421fc54b3a56e89e77b113111677da5"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.15.3+20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
 provenance = "github-attestations"
